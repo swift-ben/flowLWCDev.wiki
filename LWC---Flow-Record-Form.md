@@ -1,5 +1,6 @@
 <h2>Flow Record Form (beta)</h2>
 <p>A LWC leveraging lightning-record-edit-form and lightning-layout to expose record edit/create forms to visual flow. Admins can define what fields to display and users have the ability to add additional rows to create new records.</p>
+<p>The instantiated/edited Records are then passed back into the flow where they can be created or updated (the LWC itself does not create or update records).</p>
 <h3>Configuration Instructions</h3>
 <ol>
   <li><a href="https://test.salesforce.com/packaging/installPackage.apexp?p0=04t8c000000ybi9" target="_blank">Install the unmanaged package (Sandbox only for now)</a></li>
