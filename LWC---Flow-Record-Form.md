@@ -26,10 +26,11 @@
           <li>Input Size: define the input size for the field in a grid of 12 columns. See <a href="https://developer.salesforce.com/docs/component-library/bundle/lightning-layout-item/example" target="_blank">lightning-layout-item documentation for more info.</a></li>
         </ul>
 </li>
-      <li>In Advanced, select "Manually assign variables and define a Record Collection for the updated Records to return to your Flow</li>
+      <li>In Advanced, select "Manually assign variables and define a Record Collection for the updated Records to return to your Flow
         <ul>
           <li>If you wish to save the changes made in memory and let users return the component to make additional changes, select the same SOBject Collection you used to input into the LWC</li>
         </ul>
+</li>
       </li>
     </ol>
   </li>
