@@ -18,13 +18,14 @@
         </ul>
       </li>
       <li>Click "Add/Edit Fields"</li>  
-      <li>Use the provided UI to add field to display in the form</li>
+      <li>Use the provided UI to add field to display in the form
         <ul>
           <li>Field: select the field</li>
           <li>Label: customize the label to display on the form (not currently working)</li>
           <li>Required: set the field to be required (not currently working)</li>
           <li>Input Size: define the input size for the field in a grid of 12 columns. See <a href="https://developer.salesforce.com/docs/component-library/bundle/lightning-layout-item/example" target="_blank">lightning-layout-item documentation for more info.</a></li>
         </ul>
+</li>
       <li>In Advanced, select "Manually assign variables and define a Record Collection for the updated Records to return to your Flow</li>
         <ul>
           <li>If you wish to save the changes made in memory and let users return the component to make additional changes, select the same SOBject Collection you used to input into the LWC</li>
