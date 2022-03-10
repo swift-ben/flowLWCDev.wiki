@@ -18,8 +18,7 @@
       <li>Use Record Collection to select the collection of SObject Records from your Flow to edit/insert</li>
         <ul>
           <li>To let users edit existing records and create new ones, use records from a Record Lookup Element</li>
-          <li>To only let users create new records, use an empty collection variable</ki>
-          <li><b>Important:</b> the SObject type you use in the collection must match the Object Name selected above</li>            
+          <li>To only let users create new records, use an empty collection variable</li>
         </ul>
       </li>
       <li>Click "Add/Edit Fields"</li>  
