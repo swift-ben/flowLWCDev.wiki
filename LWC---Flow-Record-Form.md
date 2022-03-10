@@ -32,7 +32,7 @@
 </li>
       <li>In Advanced, select "Manually assign variables and define a Record Collection for the updated Records to return to your Flow
         <ul>
-        <li><b>Important: the Record Collection SOBject Type must be the same as the input Record Collection and Object Name or your Flow will fail</b></li> 
+        <li><b>Important: the Record Collection SOBject Type must be the same as the input Record Collection (3.v) and Object Name (3.iv) or your Flow will fail</b></li> 
         <li>If you wish to save the changes made in memory and let users return the component to make additional changes, select the same SOBject Collection you used to input into the LWC</li>
         </ul>
 </li>
