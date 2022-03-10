@@ -26,8 +26,8 @@
       <li>Use the provided UI to add field to display in the form
         <ul>
           <li>Field: select the field</li>
-          <li>Label: customize the label to display on the form (not currently working)</li>
-          <li>Required: set the field to be required (not currently working)</li>
+          <li>Label: customize the label to display on the form</li>
+          <li>Required: set the field to be required</li>
           <li>Input Size: define the input size for the field in a grid of 12 columns. See <a href="https://developer.salesforce.com/docs/component-library/bundle/lightning-layout-item/example" target="_blank">lightning-layout-item documentation for more info.</a></li>
         </ul>
 </li>
@@ -42,13 +42,14 @@
 </ol>
 <h3>Coming Soon...</h3>
 <ul>
-  <li>Custom labels and requiring fields</li>
-  <li>Remove fields and records</li>
-  <li>Option to disable button to add more records</li>
+  <li>Styling for required fields</li>
+  <li>Tooltips in Custom Property Editor</li>
+  <li>Option to hide "Add" button</li>
+  <li>Improved error handling</li>
   <li>lots more...</li>
 </ul>
 <h3>Caveats</h3>
 <ul>
   <li>Using lightning-record-edit-form means that this component is subject to the Permissions and Sharing Settings</li>
-  <li>This is currently in beta testing and shouldn't be used in Production</li>
+  <li>Error handling is not thorough just yet so bugs in LWCs might not be handled gracefully. Test thoroughly before implementing in Prod</li>
 </ul>
