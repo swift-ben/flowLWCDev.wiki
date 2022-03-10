@@ -40,13 +40,12 @@
     </ol>
   </li>
 </ol>
-<h3>Coming Soon...</h3>
+<h3>...</h3>
 <ul>
   <li>Styling for required fields</li>
   <li>Tooltips in Custom Property Editor</li>
   <li>Option to hide "Add" button</li>
   <li>Improved error handling</li>
-  <li>lots more...</li>
 </ul>
 <h3>Caveats</h3>
 <ul>
