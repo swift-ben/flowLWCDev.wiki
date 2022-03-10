@@ -40,7 +40,7 @@
     </ol>
   </li>
 </ol>
-<h3>...</h3>
+<h3>Coming Soon...</h3>
 <ul>
   <li>Styling for required fields</li>
   <li>Tooltips in Custom Property Editor</li>
