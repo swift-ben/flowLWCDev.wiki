@@ -13,7 +13,7 @@
     <ol>
       <li>Add a Screen Component to a Flow</li>
       <li>Drag the Flow Record Form LWC into the Screen</li>
-      <li>Wait for the config to load (this may take a minute as the LWC loads all SObjects and fields)</li>
+      <li>Wait for the config to load (this may take a minute as the LWC loads all SObjects)</li>
       <li>Use Object Name to select the SObject to provide form(s) for</li>
       <li>Use Record Collection to select the collection of SObject Records from your Flow to edit/insert
         <ul>
@@ -22,7 +22,7 @@
         </ul>
       </li>
       <li>Click "Add/Edit Fields"</li>  
-      <li>Use the provided UI to add field to display in the form
+      <li>Use the provided UI to add fields to display in the form
         <ul>
           <li>Field: select the field</li>
           <li>Label: customize the label to display on the form</li>
@@ -50,7 +50,7 @@
 </ul>
 <h3>Caveats</h3>
 <ul>
-  <li>Using lightning-record-edit-form means that this component is subject to the Permissions and Sharing Settings</li>
-  <li>lightning-record-edit-form supports most, but not all SObjects. For example, Event and Task are not supported. Read more <a href="https://developer.salesforce.com/docs/component-library/bundle/lightning-record-edit-form/documentation">here</a> under "Supported Objects"</li>
+  <li>Using lightning-record-edit-form means that this component is subject to Permissions and Sharing Settings</li>
+  <li>lightning-record-edit-form supports most, but not all, SObjects. For example, Event and Task are not supported. Read more <a href="https://developer.salesforce.com/docs/component-library/bundle/lightning-record-edit-form/documentation">here</a> under "Supported Objects"</li>
   <li>Error handling is not thorough just yet so bugs in LWCs might not be handled gracefully. Test thoroughly before implementing in Prod</li>
 </ul>
