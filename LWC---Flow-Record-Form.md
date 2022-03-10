@@ -15,7 +15,7 @@
       <li>Drag the Flow Record Form LWC into the Screen</li>
       <li>Wait for the config to load (this may take a minute as the LWC loads all SObjects and fields)</li>
       <li>Use Object Name to select the SObject to provide form(s) for</li>
-      <li>Use Record Collection to select the collection of SObject Records from your Flow to edit/insert</li>
+      <li>Use Record Collection to select the collection of SObject Records from your Flow to edit/insert
         <ul>
           <li>To let users edit existing records and create new ones, use records from a Record Lookup Element</li>
           <li>To only let users create new records, use an empty collection variable</li>
