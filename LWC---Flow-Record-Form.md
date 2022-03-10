@@ -50,5 +50,6 @@
 <h3>Caveats</h3>
 <ul>
   <li>Using lightning-record-edit-form means that this component is subject to the Permissions and Sharing Settings</li>
+  <li>lightning-record-edit-form supports most, but not all SObjects. For example, Event and Task are not supported. Read more <a href="https://developer.salesforce.com/docs/component-library/bundle/lightning-record-edit-form/documentation">here</a> under "Supported Objects"</li>
   <li>Error handling is not thorough just yet so bugs in LWCs might not be handled gracefully. Test thoroughly before implementing in Prod</li>
 </ul>
