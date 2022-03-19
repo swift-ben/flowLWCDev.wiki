@@ -20,6 +20,18 @@
 					<li>To only let users create new records, use an empty collection variable</li>			
 				</ul>
 			</li>
+			<li>To prevent users from adding new records, check "Hide Add Button"</li>
+			<li>To allow users to mark existing records for deletion, check "Allow Delete"
+				<ul>
+					<li>The LWC doesn't actually delete records. To delete the records
+						<ul>
+							<li>Set a record collection variable in the "Records to Delete" Output Value under Advanced. <b>Important: this collection must hold the same SObject as the Record Collection input variable</b></li>
+							<li>Delete the output record collection variable in the flow</li>
+							<li><i>See the Contact path in the Sample Flow for an example of deleting records</i></li>
+						</ul>
+					</li>
+				</ul>
+			</li>
 			<li>Click "Add/Edit Fields"</li>  
 			<li>Use the provided UI to add fields to display in the form	
 				<ul>		
@@ -29,26 +41,29 @@
 					<li>Input Size: define the input size for the field in a grid of 12 columns. See <a href="https://developer.salesforce.com/docs/component-library/bundle/lightning-layout-item/example" target="_blank">lightning-layout-item documentation for more info.</a></li>
 				</ul>
 			</li>
-			<li>In Advanced, select "Manually assign variables and define a Record Collection for the updated Records to return to your Flow
+			<li>In Advanced, Select "Manually assign variables" and: 
 				<ul>
-					<li><b>Important: the Record Collection SOBject Type must be the same as the input Record Collection (3.v) and Object Name (3.iv) or your Flow will fail</b></li> 
-					<li>If you wish to save the changes made in memory and let users return the component to make additional changes, select the same SOBject Collection you used to input into the LWC</li>
-				</ul>
+					<li>Use "The Records" to define a record collection for the updated records to return to your Flow
+						<ul>
+							<li><b>Important: the record collection SOBject Type must be the same as the input Record Collection (3.v) and Object Name (3.iv) or your Flow will fail</b></li> 
+							<li>If you wish to save the changes made in memory and let users return the component to make additional changes, select the same SOBject Collection you used to input into the LWC</li>
+						</ul>
+					</li>
+					<li>If deleting records, use "Records to Delete" to define a record collection to delete 
+					<ul>
+							<li><b>Important: the record collection SOBject Type must be the same as the input Record Collection (3.v) and Object Name (3.iv) or your Flow will fail</b></li> 
+							<li>Allowing users to select records to delete requires checking "Allow Delete" in the inputs</li>
+							<li>The LWC doesn't delete the records. You'll need to delete them in the flow (see the Contacts path in the Sample Flow)</li>
+						</ul>
+					</li>
+			</li>	
 			</li>
 		</ol>
 	</li>
 </ol>
-<h3>Coming Soon...</h3>
-<ul>
-<li>Styling for required fields</li>
-<li>Tooltips in Custom Property Editor</li>
-<li>Option to hide "Add" button</li>
-<li>Improved error handling</li>
-</ul>
+
 <h3>Caveats</h3>
 <ul>
-<li>For now, users only have the ability to remove rows of instantiated Records in the LWC, not to delete existing Records being edited</li>
 <li>Using lightning-record-edit-form means that this component is subject to Permissions and Sharing Settings</li>
 <li>lightning-record-edit-form supports most, but not all, SObjects. For example, Event and Task are not supported. Read more <a href="https://developer.salesforce.com/docs/component-library/bundle/lightning-record-edit-form/documentation">here</a> under "Supported Objects"</li>
-<li>Error handling is not thorough just yet so bugs in LWCs might not be handled gracefully. Test thoroughly before implementing in Prod</li>
 </ul>
