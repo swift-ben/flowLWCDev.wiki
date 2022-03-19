@@ -3,7 +3,7 @@
 <p>The instantiated/edited/deleted records are then passed back into the flow where they can be created, updated or deleted (the LWC itself does not create, update or delete records).</p>
 <h3>Configuration Instructions</h3>
 <ol>
-	<li>Install the unmanaged package in <a href="https://login.salesforce.com/packaging/installPackage.apexp?p0=04t8c000000yj0X">Production</a> or a <a href="https://test.salesforce.com/packaging/installPackage.apexp?p0=04t8c000000yj0X">Sandbox.</a></li>
+	<li>Install the unmanaged package in <a href="https://login.salesforce.com/packaging/installPackage.apexp?p0=04t8c000000z4iX">Production</a> or a <a href="https://test.salesforce.com/packaging/installPackage.apexp?p0=04t8c000000z4iX">Sandbox.</a></li>
 	<li>Review the components in the provided Sample Flow
 		<ul>
 			<li>If you want to use the Sample Flow in Production, add some filters on Get Accounts and Get Contacts to avoid attempting to query all Records</li>
