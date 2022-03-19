@@ -1,5 +1,5 @@
 <h2>Flow Record Form (beta)</h2>
-<p>A LWC leveraging lightning-record-edit-form and lightning-layout to expose record edit/create forms to visual flow. Admins can define what fields to display and users have the ability to add additional rows to create new records.</p>
+<p>A LWC leveraging lightning-record-edit-form and lightning-layout to expose record edit/create forms to visual flow. Admins can define what fields to display and users have the ability to add additional rows to create new records. Admins can also choose whether or not to allow users to add new rows or to delete existing records.</p>
 <p>The instantiated/edited records are then passed back into the flow where they can be created or updated (the LWC itself does not create or update records).</p>
 <h3>Configuration Instructions</h3>
 <ol>
