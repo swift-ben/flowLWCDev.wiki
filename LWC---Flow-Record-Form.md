@@ -51,7 +51,7 @@
 					</li>
 					<li>If deleting records, use "Records to Delete" to define a record collection to delete 
 					<ul>
-							<li><b>Important: the record collection SOBject Type must be the same as the input Record Collection (3.v) and Object Name (3.iv) or your Flow will fail</b></li> 
+							<li><b>Important: the record collection SOBject Type must be the same as the input "Record Collection" (3.iv) or your flow will fail</b></li> 
 							<li>Allowing users to select records to delete requires checking "Allow Delete" in the inputs</li>
 							<li>The LWC doesn't delete the records. You'll need to delete them in the flow (see the Contacts path in the Sample Flow)</li>
 						</ul>
