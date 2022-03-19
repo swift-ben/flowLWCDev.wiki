@@ -14,7 +14,7 @@
 			<li>Add a Screen Component to a Flow</li>
 			<li>Drag the Flow Record Form LWC into the Screen</li>
 			<li>Wait for the config to load (this may take a minute as the LWC loads all SObjects)</li>
-			<li>Use Record Collection to select the collection of SObject Records from your Flow to edit/insert
+			<li>Use "Record Collection" to select the collection of SObject Records from your flow to edit/insert
 				<ul>
 					<li>To let users edit existing records and create new ones, use records from a Record Lookup Element</li>
 					<li>To only let users create new records, use an empty collection variable</li>			
@@ -25,7 +25,7 @@
 				<ul>
 					<li>The LWC doesn't actually delete records. To delete the records
 						<ul>
-							<li>Set a record collection variable in the "Records to Delete" Output Value under Advanced. <b>Important: this collection must hold the same SObject as the Record Collection input variable</b></li>
+							<li>Set a record collection variable in the "Records to Delete" output under Advanced. <b>Important: this collection must hold the same SObject as the "Record Collection" input variable</b></li>
 							<li>Delete the output record collection variable in the flow</li>
 							<li><i>See the Contact path in the Sample Flow for an example of deleting records</i></li>
 						</ul>
@@ -45,7 +45,7 @@
 				<ul>
 					<li>Use "The Records" to define a record collection for the updated records to return to your Flow
 						<ul>
-							<li><b>Important: the record collection SOBject Type must be the same as the input Record Collection (3.v) and Object Name (3.iv) or your Flow will fail</b></li> 
+							<li><b>Important: the record collection SOBject Type must be the same as the input "Record Collection" (3.iv) or your flow will fail</b></li> 
 							<li>If you wish to save the changes made in memory and let users return the component to make additional changes, select the same SOBject Collection you used to input into the LWC</li>
 						</ul>
 					</li>
