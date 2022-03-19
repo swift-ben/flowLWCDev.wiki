@@ -1,4 +1,4 @@
-<p>Welcome to the flowLWCDev wiki! Below is a list of customizations in this repo.</p>
+<p>Welcome to the flowLWCDev wiki! Below is a list of LWCs in this repo.</p>
 
 <h2>LWCs</h2>
 <ul>
