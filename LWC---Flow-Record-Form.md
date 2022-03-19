@@ -14,6 +14,7 @@
 			<li>Add a Screen Component to a Flow</li>
 			<li>Drag the Flow Record Form LWC into the Screen</li>
 			<li>Wait for the config to load (this may take a minute as the LWC loads all SObjects)</li>
+                        <li>Hide the screen footer</li>
 			<li>Use "Record Collection" to select the collection of SObject Records from your flow to edit/insert
 				<ul>
 					<li>To let users edit existing records and create new ones, use records from a Record Lookup Element</li>
