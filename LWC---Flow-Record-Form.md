@@ -62,7 +62,7 @@
 			</li>
 		</ol>
 	</li>
-	<li>If you are expecting users to edit existing records and add new ones, you'll need to assign those records to different collections for insert/upsert in the flow after the component. See the Contacts or Accounts paths in the Sample Flow for examples.</li>
+	<li>If you are expecting users to edit existing records and add new ones, you'll need to assign those records to different collections for insert/upsert (based on whether or not they already have an Id) in the flow after the component. See the Contacts or Accounts paths in the Sample Flow for examples.</li>
 </ol>
 
 <h3>Caveats</h3>
