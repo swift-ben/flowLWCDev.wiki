@@ -15,7 +15,7 @@
 		<ol>
 			<li>Add a Screen Component to a Flow</li>
 			<li>Drag the Flow Record Form LWC into the Screen</li>
-			<li>Wait for the config to load (this may take a minute as the LWC loads all SObjects)</li>
+			<li>Wait for the config to load</li>
                         <li>Hide the screen footer</li>
 			<li>Use "Record Collection" to select the collection of SObject Records from your flow to edit/insert
 				<ul>
