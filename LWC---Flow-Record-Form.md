@@ -2,6 +2,7 @@
 <p>A LWC leveraging lightning-record-edit-form and lightning-layout to expose record edit/create forms to visual flow. Admins can define what fields to display and users have the ability to add additional rows to create new records or flag existing records for deletion. Admins can choose whether or not to allow users to add new rows or to delete existing records.</p>
 <p>The instantiated/edited/deleted records are then passed back into the flow where they can be created, updated or deleted (the LWC itself does not create, update or delete records).</p>
 <p><a href="https://youtu.be/5271O2nTJpA" target="_blank">Demo here</a></p>
+<p>This is a work in progress, so please let me know if you run across any bugs or have ideas for improvement by logging an <a href="https://github.com/swift-ben/flowLWCDev/issues" target="_blank">issue.</a></p>
 <h3>Configuration Instructions</h3>
 <ol>
 	<li>Install the unmanaged package in <a href="https://login.salesforce.com/packaging/installPackage.apexp?p0=04t8c000000z4iX">Production</a> or a <a href="https://test.salesforce.com/packaging/installPackage.apexp?p0=04t8c000000z4iX">Sandbox.</a></li>
