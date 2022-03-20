@@ -5,7 +5,7 @@
 <p>This is a work in progress, so please let me know if you run across any bugs or have ideas for improvement by logging an <a href="https://github.com/swift-ben/flowLWCDev/issues" target="_blank">issue.</a></p>
 <h3>Configuration Instructions</h3>
 <ol>
-	<li>Install the unmanaged package in <a href="https://login.salesforce.com/packaging/installPackage.apexp?p0=04t8c000000z4iX">Production</a> or a <a href="https://test.salesforce.com/packaging/installPackage.apexp?p0=04t8c000000z4iX">Sandbox.</a></li>
+	<li>Install the unmanaged package in <a href="https://login.salesforce.com/packaging/installPackage.apexp?p0=04t8c000000z4zX">Production</a> or a <a href="https://test.salesforce.com/packaging/installPackage.apexp?p0=04t8c000000z4zX">Sandbox.</a></li>
 	<li>Review the components in the provided Sample Flow
 		<ul>
 			<li>If you want to use the Sample Flow in Production, add some filters on Get Accounts and Get Contacts to avoid attempting to query all Records</li>
