@@ -13,7 +13,7 @@
 	</li>
 	<li>To configure the LWC
 		<ol>
-			<li>Add a Screen Component to a Flow</li>
+			<li>Add a Screen Component to a flow</li>
 			<li>Drag the Flow Record Form LWC into the Screen</li>
 			<li>Wait for the config to load</li>
                         <li>Hide the screen footer</li>
