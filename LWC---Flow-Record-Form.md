@@ -30,7 +30,7 @@
 						<ul>
 							<li>Set a record collection variable in the "Records to Delete" output under Advanced. <b>Important: this collection must hold the same SObject as the "Record Collection" input variable</b></li>
 							<li>Delete the output record collection variable in the flow</li>
-							<li><i>See the Contact path in the Sample Flow for an example of deleting records</i></li>
+							<li><i>See the Contacts path in the Sample Flow for an example of deleting records</i></li>
 						</ul>
 					</li>
 				</ul>
@@ -56,7 +56,7 @@
 						<ul>
 							<li><b>Important: the record collection SOBject Type must be the same as the input "Record Collection" (3.iv) or your flow will fail</b></li> 
 							<li>Allowing users to select records to delete requires checking "Allow Delete" in the inputs</li>
-							<li>The LWC doesn't delete the records. You'll need to delete them in the flow (see the Contacts path in the Sample Flow)</li>
+							<li><i>The LWC doesn't delete the records. You'll need to delete them in the flow (see the Contacts path in the Sample Flow)</i></li>
 						</ul>
 					</li>
 				</ul>	
